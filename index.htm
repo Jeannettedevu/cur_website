@@ -1,0 +1,2653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catholic University of Rwanda</title>
+    <link rel="icon" href="/curLogoWhite.png" type="image/png">
+    <link rel="shortcut icon" href="/curLogoWhite.png" type="image/png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <meta name="theme-color" content="#002c65">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    <style>
+        /* Top Navigation Bar */
+        .top-nav {
+            background-color: white;
+            color: #002c65;
+            padding: 8px 0;
+            font-size: 14px; /* Increased from 13px */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 8px 15px;
+        }
+        
+        .top-nav .nav-links {
+            background-color: #002c65;
+            padding: 8px 15px;
+            color: #f0f3f9;
+            border-radius: 10px 0 0 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .top-nav .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 13px; /* Increased from 12px */
+            padding: 4px 8px;
+            border-radius: 3px;
+            transition: background-color 0.3s;
+        }
+        
+        .top-nav .nav-links a:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+
+        /* Main Navigation */
+        .navbar {
+            background-color: #002c65 !important;
+            padding: 0.3rem 0;
+        }
+        
+        .navbar-brand img {
+            height: 45px;
+        }
+        
+        .navbar-nav .nav-link {
+            color: white !important;
+            font-weight: 500;
+            padding: 6px 8px !important;
+            margin: 0 1px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            font-size: 16px; /* Increased from 14px */
+            white-space: nowrap;
+        }
+        
+        .navbar-nav .nav-link:hover {
+            background-color: rgba(255,255,255,0.1);
+            color: #c1cc09 !important;
+        }
+        
+        .navbar-toggler {
+            border-color: rgba(255,255,255,0.3);
+        }
+        
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+
+        /* Dropdown Menus */
+        .dropdown-menu {
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            border-radius: 6px;
+            padding: 8px 0;
+            min-width: 220px;
+            margin-top: 3px;
+        }
+        
+          .dropdown-item {
+            padding: 10px 18px; 
+            font-size: 16px; 
+            color: #333;
+            transition: all 0.3s ease;
+        }
+        
+        .dropdown-item:hover {
+            background-color: #f8f9fa;
+            color: #00509e;
+            padding-left: 20px;
+        }
+        
+        .dropdown-header {
+            font-size: 13px; /* Increased from 12px */
+            font-weight: bold;
+            color: #00509e;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            padding: 8px 15px 3px 15px;
+            margin-bottom: 3px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .dropdown-divider {
+            margin: 8px 0;
+        }
+        
+        /* Special styling for Apply Now button */
+        .dropdown-menu .btn-apply {
+            background-color: #c1cc09;
+            border: none;
+            color: #002c65;
+            font-weight: bold;
+            margin: 8px 15px 3px 15px;
+            padding: 8px 14px; /* Increased padding */
+            font-size: 12px; /* Increased from 11px */
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .dropdown-menu .btn-apply:hover {
+            background-color: #002c65;
+            color: white;
+            transform: translateY(-1px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 991px) {
+            .top-nav {
+                text-align: center;
+                padding: 5px;
+            }
+            
+            .top-nav .nav-links {
+                justify-content: center;
+                margin-top: 5px;
+                width: 100%;
+                margin-left: 15px;
+                gap:0;
+            }
+            
+            /* Full-width mobile menu */
+            .navbar-collapse {
+                width: 100%;
+            }
+            
+            .navbar-nav {
+                width: 100%;
+            }
+            
+            .navbar-nav .nav-item {
+                width: 100%;
+            }
+            
+            .navbar-nav .nav-link {
+                text-align: center;
+                font-size: 18px; /* Larger font for mobile */
+                width: 100%;
+                padding: 12px 15px !important; /* Increased padding for touch */
+                margin: 2px 0;
+                border-radius: 0;
+            }
+            
+            /* Full-width dropdown menus on mobile */
+            .dropdown-menu {
+                width: 100% !important;
+                position: static !important;
+                transform: none !important;
+                border: none;
+                box-shadow: none;
+                background-color: #f8f9fa;
+                margin: 0;
+                border-radius: 0;
+            }
+            
+            .dropdown-item {
+                padding: 12px 20px; /* More padding for touch */
+                font-size: 16px; /* Larger font for mobile dropdowns */
+                width: 100%;
+                text-align: left;
+            }
+            
+            .dropdown-header {
+                font-size: 14px;
+                padding: 10px 20px 5px 20px;
+                background-color: #e9ecef;
+                margin: 0;
+                border-bottom: 1px solid #dee2e6;
+            }
+            
+            .dropdown-menu .btn-apply {
+                margin: 10px 20px;
+                padding: 12px 16px;
+                font-size: 14px;
+                width: calc(100% - 40px); /* Full width minus margins */
+                text-align: center;
+            }
+            
+            .journal-link {
+                margin-left: 0 !important;
+                margin-top: 5px !important;
+            }
+        }
+        
+        @media (min-width: 992px) {
+            .dropdown:hover .dropdown-menu {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <div class="top-nav sticky-top">
+    <!-- Left Side: Contact Information -->
+  <div class="col-md-6 col-12 d-flex flex-wrap justify-content-center justify-content-md-start align-items-center text-center text-md-start">
+                <i class="bi bi-telephone me-1"></i>
+                <span><b>Contact: +250733214677</b></span>
+                <span class="mx-2 d-none d-md-inline">|</span>
+                <i class="bi bi-envelope me-1"></i>
+                <span>Email: 
+                    <a href="mailto:catholic.university.rwanda@cur.ac.rw" style="color: #002c65; text-decoration: none;">
+                        <b>catholic.university.rwanda@cur.ac.rw</b>
+                    </a>
+                </span>
+            </div>
+
+    <!-- Right Side: Links -->
+    <div class="nav-links">
+        <a href="https://cur.ac.rw/mis/index" target="_blank"><i class="bi bi-laptop"></i> MIS</a>
+        <a href="https://cur.ac.rw/mis/main/student_portal/index" target="_blank"><i class="bi bi-person-circle"></i> Student Portal</a>
+        <a href="https://mail.cur.ac.rw:2096/" target="_blank"><i class="bi bi-envelope-open" ></i> Mail</a>
+        <a href="cur-journal" target="_blank"><i class="bi bi-journal-text"></i> Journal</a>
+    </div>
+</div>
+
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top" style="border-bottom: 3px solid #c1cc09;">
+        <div class="container-fluid" style="width: 90%; margin: 0 auto;">
+            <a class="navbar-brand text-white" href="index">
+                <img src="img/logo_banner_.png" alt="CUR Logo">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <!-- Home -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="index">
+                            <i class="bi bi-house me-1"></i> Home
+                        </a>
+                    </li>
+
+                    <!-- About -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            About
+                        </a>
+                        <div class="dropdown-menu">
+                            <div class="dropdown-header">Overview</div>
+                            <a class="dropdown-item" href="curStory">CUR Story</a>
+                            <a class="dropdown-item" href="curCampuses">Campuses</a>
+                            <a class="dropdown-item" href="#">Facts & Figures</a>
+                            <a class="dropdown-item" href="policies">Policies</a>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-header">Leadership</div>
+                            <a class="dropdown-item" href="chancellor">Chancellery</a>
+                            <a class="dropdown-item" href="governingBody">Governing Body</a>
+                            <a class="dropdown-item" href="executive_organ">Executive Organ</a>
+                            <a class="dropdown-item" href="academic_senate">Academic Senate</a>
+                            <a class="dropdown-item" href="senior_management">Management</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="ourContact">Contact Us</a>
+                        </div>
+                    </li>
+
+                    <!-- Academics -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Academics
+                        </a>
+                        <div class="dropdown-menu">
+                            <div class="dropdown-header">Faculties</div>
+                            <a class="dropdown-item" href="fed">Education</a>
+                            <a class="dropdown-item" href="fst">Science & Technology</a>
+                            <a class="dropdown-item" href="fcrs">Religious Sciences</a>
+                            <a class="dropdown-item" href="fcom">Business Studies</a>
+                            <a class="dropdown-item" href="phhn">Health Sciences</a>
+                            <a class="dropdown-item" href="fsw">Social Work</a>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-header">Programs</div>
+                            <a class="dropdown-item" href="postgraduate">Postgraduate</a>
+                            <a class="dropdown-item" href="undergraduate">Undergraduate</a>
+                            <a class="dropdown-item" href="shortCourse">Short Courses</a>
+                             <div class="dropdown-divider"></div>
+                            <div class="dropdown-header">Languages</div>
+                            <a class="dropdown-item" href="chinese-language">Chinese Language</a>
+                        </div>
+                    </li>
+
+                    <!-- Admission -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Admission
+                        </a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="admissionRequirements">Requirements</a>
+                            <a class="dropdown-item" href="admissionProcess">Process</a>
+                            <a class="dropdown-item" href="trackApplication">Track Application</a>
+                            <a href="application_guide" class="btn btn-apply">Apply Now</a>
+                        </div>
+                    </li>
+
+                    <!-- Students -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Students
+                        </a>
+                        <div class="dropdown-menu">
+                            <div class="dropdown-header">Resources</div>
+                            <a class="dropdown-item" href="https://cur.ac.rw/mis/main/student_portal/index" target="_blank">Student Portal</a>
+                            <!--<a class="dropdown-item" href="http://197.243.22.27/elearning/" target="_blank">e-Learning</a>-->
+                            <a class="dropdown-item" href="http://elearning.cur.ac.rw/" target="_blank">e-Learning</a>
+                            <a class="dropdown-item" href="#">Academic Calendar</a>
+                            <a class="dropdown-item" href="#">Fees & Payment</a>
+                            <a class="dropdown-item" href="#">Graduation</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="studentCommittee">Student Committee</a>
+                            <a class="dropdown-item" href="career_guidance.php">Career Guidance</a>
+                        </div>
+                    </li>
+
+                    <!-- Research -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Research
+                        </a>
+                        <div class="dropdown-menu">
+                            <div class="dropdown-header">Research</div>
+                            <a class="dropdown-item" href="researchCenters">Research Centers</a>
+                            <a class="dropdown-item" href="researchProject">Projects</a>
+                            <a class="dropdown-item" href="seminar">Seminars</a>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-header">Publications</div>
+                            <a class="dropdown-item" href="publications">All Publications</a>
+                            <a class="dropdown-item" href="cur-journal">CUR Journal</a>
+                        </div>
+                    </li>
+
+                    <!-- IURA -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            IURA
+                        </a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="iura-about">About IURA</a>
+                            <a class="dropdown-item" href="iura-projects">Projects</a>
+                            <a class="dropdown-item" href="iura-research">Research</a>
+                            <a class="dropdown-item" href="funnyLearning">Fun Learning Campus</a>
+                            <!--<a class="dropdown-item" href="iura-events">Events</a>-->
+                            <a class="dropdown-item" href="iura-contact">Contact</a>
+                        </div>
+                    </li>
+
+                    <!-- Partnerships -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="partnership">Partnerships</a>
+                    </li>
+
+                    <!-- News -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="news-archive">News</a>
+                    </li>
+
+                    <!-- Alumni -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="alumini">Alumni</a>
+                    </li>
+
+                    <!-- Journal (Special Link) -->
+                    <!-- <li class="nav-item">
+                        <a class="nav-link journal-link" href="cur-academic-journal" target="_blank">
+                            Journal
+                        </a>
+                    </li> -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<style>
+    /* Make carousel controls more visible */
+        .carousel-control-prev,
+        .carousel-control-next {
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+
+        .carousel-control-prev:hover,
+        .carousel-control-next:hover {
+            opacity: 1;
+        }
+
+        /* Custom styling for better visibility */
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 50%;
+            width: 3rem;
+            height: 3rem;
+            padding: 0.8rem;
+        }
+
+        /* Alternative: Use custom arrows with background */
+        .custom-carousel-control {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.8);
+            color: #333;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 20px;
+            z-index: 10;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .custom-carousel-control:hover {
+            background-color: rgba(255, 255, 255, 1);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .custom-carousel-control.prev {
+            left: 20px;
+        }
+
+        .custom-carousel-control.next {
+            right: 20px;
+        }
+
+</style>
+
+    <style>
+        :root {
+            --primary-color: #002c65;
+            --secondary-color: #1e4a72;
+            --accent-color: #f39c12;
+            --light-gray: #f8f9fa;
+            --text-dark: #333;
+            --text-light: #666;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        /* Hero Carousel Improvements */
+     .hero-section {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 0;
+   }
+   
+   .hero-section .carousel-item {
+    height: 60vh; /* desktop */
+}
+
+
+
+.carousel-item {
+    position: relative;
+    height: auto; /* Important to make padding-bottom work */
+}
+
+.carousel-item img {
+   max-width: 100%;
+    max-height: 100%;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: brightness(0.9);
+}
+
+.hero-section .carousel-item img {
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    #heroCarousel .carousel-inner {
+        height: 30vh; /* Adjust height for mobile */
+    }
+
+    #heroCarousel .carousel-item img {
+       max-height: 100%;
+        object-fit: fill; /* ensure full image is visible */
+    }
+}
+
+   .carousel-item .carousel-caption {
+                position: absolute;
+                bottom: 1rem;           /* stays at the bottom */
+                left: 50%;
+                transform: translateX(-50%);  /* only center horizontally */
+                width: 90%;
+                max-width: 800px;
+                text-align: center;
+                z-index: 2;
+            }
+
+        .carousel-caption h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 300;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    animation: slideInUp 1s ease-out;
+    color: white;
+        }
+
+        .carousel-caption p {
+            font-size: clamp(1.1rem, 2vw, 1.5rem);
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+            animation: slideInUp 1s ease-out 0.3s both;
+        }
+
+        /* Enhanced Carousel Controls */
+        .custom-carousel-control {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 24px;
+            font-weight: bold;
+            z-index: 10;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .custom-carousel-control:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-50%) scale(1.1);
+            box-shadow: 0 8px 25px rgba(0,44,101,0.3);
+        }
+
+        .custom-carousel-control.prev {
+            left: 30px;
+        }
+
+        .custom-carousel-control.next {
+            right: 30px;
+        }
+
+        /* Banner Section */
+        .banner-section {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .banner-link {
+            text-decoration: none;
+            transition: transform 0.3s ease;
+            display: block;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .banner-link:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .banner-img {
+            width: 100%;
+            max-width: 800px;
+            transition: transform 0.3s ease;
+        }
+
+        .banner-link:hover .banner-img {
+            transform: scale(1.05);
+        }
+
+        /* Rector Section */
+        .rector-section {
+            padding: 40px 0;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .rector-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        .rector-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .rector-img:hover {
+            transform: scale(1.05);
+        }
+
+        .rector-section h2 {
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            font-weight: 700;
+        }
+
+        .rector-section p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+
+        /* Info Section Cards */
+        .info-section {
+            padding: 60px 0;
+            background: var(--light-gray);
+        }
+
+        .info-section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 4rem;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .info-section .card {
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .info-section .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+
+        .info-section .card img {
+            transition: transform 0.3s ease;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .info-section .card:hover img {
+            transform: scale(1.05);
+        }
+
+        .info-section .card-body {
+            padding: 2rem;
+        }
+
+        * Enhanced News Cards Design - Replace your existing .news-documents-section styles */
+
+.news-documents-section {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+    position: relative;
+}
+
+.news-documents-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23002c65" opacity="0.02"/><circle cx="75" cy="75" r="1" fill="%23002c65" opacity="0.02"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    pointer-events: none;
+}
+
+.news-documents-section h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin:4rem 0;
+    position: relative;
+    text-align: center;
+}
+
+.news-documents-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    border-radius: 2px;
+}
+
+/* Enhanced News Card Styles */
+.news-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    height: 100%;
+    position: relative;
+    cursor: pointer;
+}
+
+.news-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    z-index: 1;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover::before {
+    transform: scaleX(1);
+}
+
+.news-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 44, 101, 0.15);
+}
+
+/* Image Container */
+.news-card .card-img-container {
+    position: relative;
+    overflow: hidden;
+    height: 180px;
+}
+
+.news-card .card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.news-card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+/* Image Overlay */
+.news-card .img-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to bottom, 
+        rgba(0, 44, 101, 0) 0%, 
+        rgba(0, 44, 101, 0.1) 50%, 
+        rgba(0, 44, 101, 0.3) 100%
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.news-card:hover .img-overlay {
+    opacity: 1;
+}
+
+/* Date Badge */
+.news-card .date-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 2;
+}
+
+.news-card .date-badge i {
+    margin-right: 4px;
+    color: var(--accent-color);
+}
+
+/* Card Body */
+.news-card .card-body {
+    padding: 0 1rem;
+    position: relative;
+}
+
+.news-card .card-title {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 1.25rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.news-card:hover .card-title {
+    color: var(--secondary-color);
+}
+
+.news-card .card-text {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Card Footer */
+.news-card .card-footer {
+    background: transparent;
+    border: none;
+    padding: 1rem 1rem 1rem 1rem;
+}
+
+/* Enhanced Read More Button */
+.news-card .btn-primary {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    border: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-weight: 400;
+    font-size: 0.675rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.news-card .btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.news-card .btn-primary:hover::before {
+    left: 100%;
+}
+
+.news-card .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 44, 101, 0.3);
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+    color: white;
+    text-decoration: none;
+}
+
+.news-card .btn-primary::after {
+    content: '';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    margin-left: 2px;
+    transition: transform 0.3s ease;
+}
+
+.news-card .btn-primary:hover::after {
+    transform: translateX(3px);
+}
+
+/* Enhanced View All Button */
+.view-all-btn {
+    background: var(--primary-color);
+    border: none;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 30px;
+    font-weight: 400;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.view-all-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.view-all-btn:hover::before {
+    left: 100%;
+}
+
+.view-all-btn:hover {
+    background: var(--secondary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 44, 101, 0.3);
+    color: white;
+    text-decoration: none;
+}
+
+/* Loading Animation */
+@keyframes newsCardLoad {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.news-card.loading {
+    animation: newsCardLoad 0.8s ease forwards;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .news-card .card-body {
+        padding: 1rem;
+    }
+    
+    .news-card .card-footer {
+        padding: 1rem 1rem 1rem 1rem;
+    }
+    
+    .news-documents-section h2 {
+        font-size: 2rem;
+    }
+    
+    .news-card .card-img-container {
+        height: 160px;
+    }
+}
+
+        /* Staff Section */
+        .staff-section {
+            padding: 40px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .staff-section h2 {
+            font-size: 3rem;
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 4rem;
+        }
+
+        .staff-section .card {
+            border: none;
+            border-radius: 20px;
+            /*box-shadow: 0 10px 30px rgba(0,0,0,0.1);*/
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        .staff-section .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+
+       .staff-section .card-img-top {
+    width: 100%;
+    height: 200px;        
+    object-fit: contain;
+    transition: transform 0.3s ease;
+    background-color: #f0f0f0; /* optional, for letterbox background */
+}
+
+
+        .staff-section .card:hover .card-img-top {
+            transform: scale(1.1);
+        }
+
+        .staff-section .card-title {
+            color: var(--primary-color);
+            font-weight: 400;
+        }
+
+
+        /* Stats Section */
+        .stats-section {
+            padding: 40px 0;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+        }
+
+        .stats-section h2 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 4rem;
+            font-weight: 700;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 1rem;
+            border-radius: 15px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.2);
+        }
+
+        .stat-box .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-box h3 {
+            font-size: 3rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--accent-color);
+        }
+
+        .stat-box p {
+            font-size: 1rem;
+        }
+
+        /* Partners Section */
+        .partners-section {
+            padding: 60px 0;
+            background: white;
+        }
+
+        .partners-section h2 {
+            text-align: center;
+            font-size: 3rem;
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 4rem;
+        }
+
+        .partner-card {
+            padding: 2rem;
+            border-radius: 15px;
+            background: var(--light-gray);
+            transition: all 0.3s ease;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .partner-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .partner-logo {
+            width: 100%;
+            object-fit: contain;
+            /*filter: grayscale(100%);*/
+            transition: filter 0.3s ease;
+        }
+
+        .partner-card:hover .partner-logo {
+            filter: grayscale(0%);
+        }
+
+        /* Testimonial Section */
+        .testimonial-section {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .testimonial-section h2 {
+            text-align: center;
+            font-size: 3rem;
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 4rem;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonial-card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1.5rem;
+            border: 4px solid var(--primary-color);
+        }
+
+        .testimonial-card h5 {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        /* Animations */
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .custom-carousel-control {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+
+            .custom-carousel-control.prev {
+                left: 15px;
+            }
+
+            .custom-carousel-control.next {
+                right: 15px;
+            }
+
+            .rector-section h2,
+            .info-section h2,
+            .news-documents-section h2,
+            .staff-section h2,
+            .stats-section h2,
+            .partners-section h2,
+            .testimonial-section h2 {
+                font-size: 1.5rem;
+            }
+
+            .carousel-caption h1 {
+                font-size: 2rem;
+            }
+
+            .carousel-caption p {
+                font-size: 1rem;
+            }
+        }
+
+        /* Custom Button Styles */
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,44,101,0.3);
+            background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+        }
+
+        /* Floating WhatsApp Button Enhancement */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            color: white;
+            text-decoration: none;
+        }
+        
+/* Enhanced Bank Information Banner Styles - Fixed Positioning */
+.bank-info-banner {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(45deg, #002c65, #003d7a, #004e8f, #003d7a, #002c65);
+    background-size: 400% 400%;
+    animation: gradientShift 3s ease infinite, pulse 2s ease-in-out infinite alternate;
+    color: white;
+    padding: 12px 0;
+    z-index: 15;
+    box-shadow: 0 -5px 25px rgba(0, 44, 101, 0.4), 0 0 20px rgba(0, 44, 101, 0.3);
+    border-top: 3px solid rgba(255, 255, 255, 0.3);
+    position: absolute;
+    overflow: hidden;
+    margin-bottom: 0;
+}
+
+/* Animated background gradient */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Subtle pulsing effect - Updated for navy blue */
+@keyframes pulse {
+    0% { 
+        box-shadow: 0 -5px 25px rgba(0, 44, 101, 0.4), 0 0 20px rgba(0, 44, 101, 0.3);
+        transform: translateY(0);
+    }
+    100% { 
+        box-shadow: 0 -8px 35px rgba(0, 44, 101, 0.6), 0 0 30px rgba(0, 44, 101, 0.5);
+        transform: translateY(-2px);
+    }
+}
+
+/* Floating sparkles effect */
+.bank-info-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shine 3s ease-in-out infinite;
+}
+
+@keyframes shine {
+    0% { left: -100%; }
+    50% { left: 100%; }
+    100% { left: 100%; }
+}
+
+.bank-info-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.bank-info-content i {
+    font-size: 1.8rem;
+    color: #f39c12;
+    animation: bounce 2s ease-in-out infinite;
+    text-shadow: 0 0 10px rgba(243, 156, 18, 0.8);
+    filter: drop-shadow(0 0 8px rgba(243, 156, 18, 0.6));
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-8px); }
+    60% { transform: translateY(-4px); }
+}
+
+.bank-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: textGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes textGlow {
+    0% { 
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgba(255, 255, 255, 0.3);
+    }
+    100% { 
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 255, 255, 0.6);
+    }
+}
+
+.bank-text strong {
+    color: #f39c12;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: linear-gradient(45deg, #f39c12, #ffcc02, #f39c12);
+    background-size: 200% 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: textShimmer 2s ease-in-out infinite;
+}
+
+@keyframes textShimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+/* Blinking attention effect */
+.bank-info-banner.attention {
+    animation: gradientShift 3s ease infinite, pulse 2s ease-in-out infinite alternate, attention 1s ease-in-out infinite;
+}
+
+@keyframes attention {
+    0%, 100% { 
+        filter: brightness(1);
+        transform: scale(1);
+    }
+    50% { 
+        filter: brightness(1.2);
+        transform: scale(1.02);
+    }
+}
+
+@media (max-width: 768px) {
+    .bank-info-banner {
+        padding: 6px 0; /* less vertical padding */
+    }
+
+    .bank-info-content {
+        flex-wrap: wrap;
+        gap: 8px; /* smaller gaps */
+    }
+
+    .bank-info-content i {
+        font-size: 0.8rem; /* smaller icons */
+    }
+
+    .bank-text {
+        font-size: 0.45rem; /* smaller text */
+        line-height: 1.2;
+    }
+}
+
+@media (max-width: 480px) {
+    .bank-info-content {
+        flex-direction: column; /* stack items vertically if very narrow */
+        gap: 6px;
+    }
+    
+    .bank-text {
+        font-size: 0.4rem;
+    }
+
+    .bank-info-content i {
+        font-size: 0.4rem;
+    }
+}
+
+/* Initial entrance animation */
+.bank-info-banner {
+    animation: slideInUp 1.2s ease-out 0.8s both, gradientShift 3s ease infinite 1.5s, pulse 2s ease-in-out infinite 2s alternate;
+}
+
+/* Twinkle effect for star icon */
+@keyframes twinkle {
+    0% { 
+        transform: scale(1) rotate(0deg);
+        opacity: 0.7;
+    }
+    100% { 
+        transform: scale(1.3) rotate(15deg);
+        opacity: 1;
+    }
+}
+
+/* Optional: Add a subtle border animation */
+.bank-info-banner::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+    animation: borderFlow 2s ease-in-out infinite;
+}
+
+@keyframes borderFlow {
+    0%, 100% { transform: translateX(-100%); }
+    50% { transform: translateX(100%); }
+}
+
+/* Hover effect for the entire banner */
+.bank-info-banner:hover {
+    animation-play-state: paused;
+    filter: brightness(1.1);
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+/* Alternative floating style */
+.bank-info-floating {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(0, 44, 101, 0.9);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    z-index: 10;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.bank-info-floating strong {
+    color: var(--accent-color);
+}
+
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+    </style>
+
+<!-- Hero Section with Carousel -->
+<section id="heroCarousel" class="hero-section carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+                    <div class="carousel-item active h-100">
+                <img src="./mis/main/img/4c4eb882b016f9df1f03c4d661d37bb9.png" class="d-block w-100" alt="Slide Image">
+                                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center text-center">
+                                                    <h1 class="display-4">CUR Eleventh Graduation Ceremony</h1>
+                                                                    </div>
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/nyange.png" class="d-block w-100" alt="Slide Image">
+                                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center text-center">
+                                                    <h1 class="display-4">EDUCATION ROOTED IN REMEMBRANCE, COMPASSION, AND UNITY: INSPIRED BY THE LEGACY OF NYANGE</h1>
+                                                                    </div>
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/paterneshipWithSEAMK.png" class="d-block w-100" alt="Slide Image">
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/QWQWERESDSFSDSD.png" class="d-block w-100" alt="Slide Image">
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/facultyBanner00d.png" class="d-block w-100" alt="Slide Image">
+                                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center text-center">
+                                                    <h1 class="display-4">Join Our Community</h1>
+                                                                            <p class="lead">Be part of a vibrant and inclusive academic community.</p>
+                                            </div>
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/facultyBanner003.png" class="d-block w-100" alt="Slide Image">
+                                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center text-center">
+                                                    <h1 class="display-4">Join Our Community</h1>
+                                                                            <p class="lead">Be part of a vibrant and inclusive academic community.</p>
+                                            </div>
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/digitalPayment.png" class="d-block w-100" alt="Slide Image">
+                                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center text-center">
+                                                    <h1 class="display-4">Reach out to us</h1>
+                                                                            <p class="lead">Explore our wide range of programs tailored for excellence.</p>
+                                            </div>
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/1754928152_Kigali_campus_banner(1).jpg" class="d-block w-100" alt="Slide Image">
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/1754930404_chinese language.jpg" class="d-block w-100" alt="Slide Image">
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/1756226452_LanguageBanner.jpg" class="d-block w-100" alt="Slide Image">
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/1767080533_cathechesisAndSocialBanner.png" class="d-block w-100" alt="Slide Image">
+                                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center text-center">
+                                                    <h1 class="display-4">Join Our Community</h1>
+                                                                            <p class="lead">Be part of a vibrant and inclusive academic community.</p>
+                                            </div>
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/1756295524_healthBanner.jpg" class="d-block w-100" alt="Slide Image">
+                                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center text-center">
+                                                    <h1 class="display-4">Join Our Community</h1>
+                                                                            <p class="lead">Be part of a vibrant and inclusive academic community.</p>
+                                            </div>
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/1756295556_BusinessBanner.jpg" class="d-block w-100" alt="Slide Image">
+                                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center text-center">
+                                                    <h1 class="display-4">Join Our Community</h1>
+                                                                            <p class="lead">Be part of a vibrant and inclusive academic community.</p>
+                                            </div>
+                            </div>
+                    <div class="carousel-item  h-100">
+                <img src="./mis/main/img/1757488063_cpa_website_banner.png" class="d-block w-100" alt="Slide Image">
+                            </div>
+            </div>
+
+    <!-- Enhanced Bank Account Information Banner -->
+    <div class="bank-info-banner">
+        <div class="container">
+            <div class="bank-info-content">
+                <i class="fas fa-university"></i>
+                <span class="bank-text">
+                    💳 <strong>Equity Bank:</strong> 4009201274006 | <strong>Bank of Kigali:</strong> 100239674199 | CUR-KIGALI-CAMPUS 💳
+                </span>
+                <i class="fas fa-star" style="font-size: 1.2rem; color: #f39c12; animation: twinkle 1.5s ease-in-out infinite alternate;"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="custom-carousel-control prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        &#8249;
+    </button>
+    <button class="custom-carousel-control next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        &#8250;
+    </button>
+</section>
+    
+    <!-- Responsive Banner with Hover Effect -->
+<center>
+  <div class="container py-4 my-1" style="max-width: 800px;">
+    <a href="https://www.cur.ac.rw/application_guide" target="_blank" class="d-block banner-link">
+      <img src="img/March_intake.png" 
+           alt="CUR Kigali Campus September Intake"
+           class="img-fluid w-100" 
+           style="border-radius: 0; max-height: 250px; object-fit: cover;">
+    </a>
+  </div>
+</center>
+
+<!-- Rector's Message Section -->
+     <section class="rector-section">
+    <div class="container">
+        <div class="row align-items-stretch">
+            <div class="col-md-6 mb-5 mb-md-0">
+                <img src="img/curRector.png" alt="Rector Image" class="rector-img">
+            </div>
+           <div class="col-lg-6">
+    <h2 style="color: white;">Message from the Rector</h2>
+    <p style="color: white;">
+        Welcome to our university. We are committed to providing a learning environment that nurtures the holistic development of students. 
+        Our institution prides itself on academic excellence, innovative research, and a vibrant campus life that fosters both personal and 
+        professional growth. We invite you to join our community where we strive to shape the future leaders of tomorrow.
+    </p>
+</div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Academic Information Section -->
+<section class="info-section">
+    <div class="container">
+        <h2>Important Information</h2>
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://cur.ac.rw/images/awards.png" 
+                         class="card-img-top" alt="Academic Awards">
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text flex-grow-1">Discover our prestigious academic awards and the criteria for achieving them.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://cur.ac.rw/images/admission_req.png" 
+                         class="card-img-top" alt="Admission Requirements">
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text flex-grow-1">Learn about the necessary documents and criteria needed to apply for our programs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://cur.ac.rw/images/tuition.png"
+                         class="card-img-top" alt="Payment Fees">
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text flex-grow-1">Find all the information regarding tuition fees and other payment-related inquiries.</p>
+                         <!--<a href="#" class="btn btn-primary mt-auto">Check Fees</a>-->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- News and Documents Section -->
+<section class="news-documents-section">
+    <div class="container">
+        <h2 class="mb-5">Latest News & Updates</h2>
+        <div class="row">
+            <!-- Latest News Section - Now full width -->
+            <div class="col-md-12">
+                <div class="row">
+                                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_69785df138d357.07766416.jpg" 
+                         class="card-img-top" 
+                         alt="CUR – SHAPING EDUCATION FOR A GLOBAL FUTURE">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> January 27, 2026                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">CUR – SHAPING EDUCATION FOR A GLOBAL FUTURE</h5>
+                    <p class="card-text">On Friday, 23 January 2026, the Training Center of Fun Learning at the Catholic University of Rwanda (CUR) visited several...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=CUR+%E2%80%93+SHAPING+EDUCATION+FOR+A+GLOBAL+FUTURE" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.1s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_69736ab3efbd15.72764596.jpg" 
+                         class="card-img-top" 
+                         alt="BUILD YOUR FUTURE IN PFM PROFESSIONALIZATION">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> January 23, 2026                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">BUILD YOUR FUTURE IN PFM PROFESSIONALIZATION</h5>
+                    <p class="card-text">The Catholic University of Rwanda (CUR), together with the Ministry of Finance and Economic Planning (MINECOFIN) and ICPAR, held a...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=BUILD+YOUR+FUTURE+IN+PFM+PROFESSIONALIZATION" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.2s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_694a556184fe32.94992391.jpg" 
+                         class="card-img-top" 
+                         alt="CUR AND UKSW: ESTABLISHING AND STRENGTHENING PARTNERSHIP FOR DUAL DEGREE THEOLOGY PROGRAMS">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> December 23, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">CUR AND UKSW: ESTABLISHING AND STRENGTHENING PARTNERSHIP FOR...</h5>
+                    <p class="card-text">From December 20 to 22, 2025, the Catholic University of Rwanda (CUR) had the pleasure of hosting a delegation from...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=CUR+AND+UKSW%3A+ESTABLISHING+AND+STRENGTHENING+PARTNERSHIP+FOR+DUAL+DEGREE+THEOLOGY+PROGRAMS" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.3s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_693fefff2eba73.78045685.jpg" 
+                         class="card-img-top" 
+                         alt="CUR SHINES IN THE RWANDA VARSITY LEAGUE">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> December 15, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">CUR SHINES IN THE RWANDA VARSITY LEAGUE</h5>
+                    <p class="card-text">The Catholic University of Rwanda (CUR) is pleased to share a strong 3–0 victory over the Institut Catholique de Kabgayi...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=CUR+SHINES+IN+THE+RWANDA+VARSITY+LEAGUE" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.4s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_693feeb6069653.30041675.jpg" 
+                         class="card-img-top" 
+                         alt="GROWING A GREENER RWANDA, TOGETHER: CUR &amp; EQUITY BANK">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> December 15, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">GROWING A GREENER RWANDA, TOGETHER: CUR &amp; EQUITY...</h5>
+                    <p class="card-text">The Catholic University of Rwanda (CUR), in partnership with Equity Bank Rwanda, is proudly leading a bold initiative that turns...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=GROWING+A+GREENER+RWANDA%2C+TOGETHER%3A+CUR+%26+EQUITY+BANK" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.5s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_693d0f28bc56b2.66983843.jpg" 
+                         class="card-img-top" 
+                         alt="CUR TAKES A MAJOR LEAP FORWARD">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> December 13, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">CUR TAKES A MAJOR LEAP FORWARD</h5>
+                    <p class="card-text">A HISTORIC INTERNATIONAL SEMINAR OPENS A NEW CHAPTER OF GROWTH AND INNOVATIONThe Catholic University of Rwanda (CUR) has reached an...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=CUR+TAKES+A+MAJOR+LEAP+FORWARD" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.6s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_693c1d1e0a09e0.17491199.jpg" 
+                         class="card-img-top" 
+                         alt="CUR SHINES WITH JOY AND UNITY: A VIBRANT CHRISTMAS AND NEW YEAR 2026 CELEBRATION">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> December 12, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">CUR SHINES WITH JOY AND UNITY: A VIBRANT...</h5>
+                    <p class="card-text">The Catholic University of Rwanda lit up with colour, music, and excitement on Wednesday, 10 December 2025, as both Taba...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=CUR+SHINES+WITH+JOY+AND+UNITY%3A+A+VIBRANT+CHRISTMAS+AND+NEW+YEAR+2026+CELEBRATION" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.7s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_6932fedc220556.56151681.jpg" 
+                         class="card-img-top" 
+                         alt="GAIN A COMPETITIVE EDGE: CHINESE LANGUAGE STUDIES AT CUR">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> December 5, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">GAIN A COMPETITIVE EDGE: CHINESE LANGUAGE STUDIES AT...</h5>
+                    <p class="card-text">The Chinese language program at the Catholic University of Rwanda (CUR) provides students with a valuable opportunity to stand out...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=GAIN+A+COMPETITIVE+EDGE%3A+CHINESE+LANGUAGE+STUDIES+AT+CUR" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.8s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_68fccdf7d1e082.63889449.jpg" 
+                         class="card-img-top" 
+                         alt="CUR EXPANDS TO KIGALI: A NEW CAMPUS EMPOWERING CUTTING-EDGE KNOWLEDGE">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> October 25, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">CUR EXPANDS TO KIGALI: A NEW CAMPUS EMPOWERING...</h5>
+                    <p class="card-text">Since October 13, 2025, the Catholic University of Rwanda (CUR) has begun teaching activities at its Kigali Campus in Nyamirambo,...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=CUR+EXPANDS+TO+KIGALI%3A+A+NEW+CAMPUS+EMPOWERING+CUTTING-EDGE+KNOWLEDGE" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 0.9s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_68f344dbe2ee08.74225327.jpg" 
+                         class="card-img-top" 
+                         alt="CUR AND UNIVERSITY OF PARMA STRENGTHENED EXCELLENCE IN NURSING EDUCATION">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> October 19, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">CUR AND UNIVERSITY OF PARMA STRENGTHENED EXCELLENCE IN...</h5>
+                    <p class="card-text">The Catholic University of Rwanda (CUR) proudly hosted representatives from the University of Parma (Italy), Prof. Antonio BONACARO and Dr....</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=CUR+AND+UNIVERSITY+OF+PARMA+STRENGTHENED+EXCELLENCE+IN+NURSING+EDUCATION" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 1s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_68e7be013f0359.46521567.jpg" 
+                         class="card-img-top" 
+                         alt="CUR–BTCV (USA) COLLABORATION">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> October 9, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">CUR–BTCV (USA) COLLABORATION</h5>
+                    <p class="card-text">BUILDING BRIDGES OF KNOWLEDGE, FAITH, AND SERVICEOn 9 October 2025, the Catholic University of Rwanda (CUR) proudly started a transformative...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=CUR%E2%80%93BTCV+%28USA%29+COLLABORATION" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                                
+                         <div class="col-md-4 mb-4">
+            <div class="card h-100 news-card loading" style="animation-delay: 1.1s;">
+                <div class="card-img-container">
+                    <img src="mis/main/school_web/web_docs/web_images/news_68e686c1545bd3.57739796.jpg" 
+                         class="card-img-top" 
+                         alt="A NEW ERA OF EXCELLENCE: CUR PARTNERS WITH CARDINAL STEFAN WYSZYNSKI UNIVERSITY (POLAND)">
+                    <div class="img-overlay"></div>
+                    <div class="date-badge">
+                        <i class="fas fa-calendar-alt"></i> October 8, 2025                    </div>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">A NEW ERA OF EXCELLENCE: CUR PARTNERS WITH...</h5>
+                    <p class="card-text">The Catholic University of Rwanda (CUR) is proud to announce a groundbreaking partnership with the Cardinal Stefan Wyszynski University (UKSW)...</p>
+                </div>
+                <div class="card-footer bg-transparent">
+                    <a href="blogPost.php?read=A+NEW+ERA+OF+EXCELLENCE%3A+CUR+PARTNERS+WITH+CARDINAL+STEFAN+WYSZYNSKI+UNIVERSITY+%28POLAND%29" 
+   class="btn btn-primary">
+   Read More <i class="bi bi-arrow-right"></i>
+</a>
+
+
+                </div>
+            </div>
+        </div>
+                    </div>
+                
+                <div class="text-center mt-3 mb-3">
+                    <a href="news-archive" class="view-all-btn">
+                        <i class="fas fa-newspaper"></i> View All News
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Staff Section -->
+<section class="staff-section">
+    <div class="container">
+        <h2 class="text-center">Meet Our Staff</h2>
+        <div id="staffCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-inner">
+
+                <!-- First Slide -->
+                <div class="carousel-item active">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <img src="img/staffs/academicRegistrar.png" class="card-img-top" alt="MUTAYOMBA Syslvetre">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">MUTAYOMBA Syslvetre</h5>
+                                    <p class="card-text">Academic Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/ngogaTito.jpeg" class="card-img-top" alt="NGOGA Tito">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NGOGA Tito</h5>
+                                    <p class="card-text">Assistant Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="Protais BIZIMANA">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Protais BIZIMANA</h5>
+                                    <p class="card-text">Assistant Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Second Slide -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <img src="img/staffs/ngogaTito.jpeg" class="card-img-top" alt="NGOGA Tito">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NGOGA Tito</h5>
+                                    <p class="card-text">Assistant Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="NIYONSABA Esperance">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NIYONSABA Esperance</h5>
+                                    <p class="card-text">Assistant Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="GASANGO Liliane">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">GASANGO Liliane</h5>
+                                    <p class="card-text">Director of Administration and Finance</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250 780 604 140</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Third Slide -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="NSHIMIYIMANA Emmanuel">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NSHIMIYIMANA Emmanuel</h5>
+                                    <p class="card-text">Academic secretary</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="NDAYISHIMIYE Jean Damascene">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NDAYISHIMIYE Jean Damascene</h5>
+                                    <p class="card-text">Chief Accountant</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250 783 290 885</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/academicRegistrar.png" class="card-img-top" alt="MUTAYOMBA Syslvetre">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">MUTAYOMBA Syslvetre</h5>
+                                    <p class="card-text">Academic Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fourth Slide -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="NIYONSABA Esperance">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NIYONSABA Esperance</h5>
+                                    <p class="card-text">Assistant Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/ngogaTito.jpeg" class="card-img-top" alt="NGOGA Tito">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NGOGA Tito</h5>
+                                    <p class="card-text">Assistant Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="NSHIMIYIMANA Emmanuel">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NSHIMIYIMANA Emmanuel</h5>
+                                    <p class="card-text">Assistant Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fifth Slide -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="GASANGO Liliane">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">GASANGO Liliane</h5>
+                                    <p class="card-text">Director of Administration and Finance</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250 780 604 140</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="NIYONSABA Esperance">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NIYONSABA Esperance</h5>
+                                    <p class="card-text">Assistant Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="GASANGO Liliane">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">GASANGO Liliane</h5>
+                                    <p class="card-text">Director of Administration and Finance</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250 780 604 140</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sixth Slide -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="NDAYISHIMIYE Jean Damascene">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NDAYISHIMIYE Jean Damascene</h5>
+                                    <p class="card-text">Chief Accountant</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250 783 290 885</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/user.png" class="card-img-top" alt="NDAYISHIMIYE Jean Damascene">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">NDAYISHIMIYE Jean Damascene</h5>
+                                    <p class="card-text">Chief Accountant</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250 783 290 885</small></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4 mb-4 d-none d-lg-block">
+                            <div class="card h-100">
+                                <img src="img/staffs/academicRegistrar.png" class="card-img-top" alt="MUTAYOMBA Syslvetre">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">MUTAYOMBA Syslvetre</h5>
+                                    <p class="card-text">Academic Registrar</p>
+                                    <p class="card-text"><small class="text-muted"><i class="fas fa-phone"></i> +250733214677</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Carousel Controls -->
+            <button class="custom-carousel-control prev" type="button" data-bs-target="#staffCarousel" data-bs-slide="prev">
+                &#8249;
+            </button>
+            <button class="custom-carousel-control next" type="button" data-bs-target="#staffCarousel" data-bs-slide="next">
+                &#8250;
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Optional: Link to Bootstrap JavaScript for carousel functionality -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- University Statistics Section -->
+  <section class="stats-section">
+    <div class="container">
+        <h2 style="color:white;">Our Impact in Numbers</h2>
+        <div class="row g-3">
+    <!-- Students -->
+    <div class="col-12 col-md-3">
+        <div class="stat-box">
+            <div class="icon">🎓</div>
+            <h3>3K+</h3>
+            <p>Students</p>
+        </div>
+    </div>
+
+    <!-- Alumni -->
+    <div class="col-12 col-md-3">
+        <div class="stat-box">
+            <div class="icon">🎓</div>
+            <h3>5K+</h3>
+            <p>Alumni</p>
+        </div>
+    </div>
+
+    <!-- Nationalities -->
+    <div class="col-12 col-md-3">
+        <div class="stat-box">
+            <div class="icon">🌍</div>
+            <h3>6+</h3>
+            <p>Nationalities</p>
+        </div>
+    </div>
+
+    <!-- Graduations -->
+    <div class="col-12 col-md-3">
+        <div class="stat-box">
+            <div class="icon">🎓</div>
+            <h3>10+</h3>
+            <p>Graduations</p>
+        </div>
+    </div>
+</div>
+
+    </div>
+</section>
+<!-- Partners Section -->
+<section class="partners-section" class="bg-white">
+    <div class="container">
+        <h2>Our Partners</h2>
+        <div class="row">
+             <!-- Partner Card 1 -->
+             <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://www.mineduc.gov.rw/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Coat_of_arms_of_Rwanda.svg" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://www.uni-bayreuth.de/" target="_blank"><img src="https://mmc-agentur.de/wp-content/uploads/2020/01/universitaet-bayreuth-logo-1.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://www.seamk.fi/en/" target="_blank"><img src="img/SeAMK.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>
+            <!--<div class="col-md-3 col-sm-6 mb-4">-->
+            <!--    <div class="partner-card">-->
+            <!--        <a href="https://www.unipr.it" target="_blank"><img src="https://lab.fi/themes/custom/lab/lab-logo.svg" alt="Partner Logo" class="partner-logo"></a>-->
+            <!--    </div>-->
+            <!--</div>-->
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://www.unipr.it/" target="_blank"><img src="https://translit-eu.unibit.bg/wp-content/uploads/2022/04/logo-universita-parma-edited.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://lab.fi/en" target="_blank"><img src="https://lab.fi/themes/custom/lab/lab-logo.svg" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>   
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://www.catholic.edu/" target="_blank"><img src="img/Catholic_univ_america_full_logo.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>   
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://www.kent.edu/" target="_blank"><img src="img/kent_state.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>   
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://ci.cn/en/gywm" target="_blank"><img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTgdv33npmuE1fMxHxJWLPV7ZCErIA75TYTadtE2AcNa3nDbBxtlGUZOHk3IHWuhqLk2RGXA6DCw4G1VmmcJSe-ZpGtZz3GQXMaFVcrgU" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>   
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://equitygroupholdings.com/rw/" target="_blank"><img src="img/equity-bank-logo.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>   
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://www.kab.ac.ug/" target="_blank"><img src="img/kabale.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>   
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://chancen.international/" target="_blank"><img src="img/Chancen-Logo-1.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>   
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="partner-card">
+                    <a href="https://www.euclid.int/" target="_blank"><img src="img/EUCLIDE.png" alt="Partner Logo" class="partner-logo"></a>
+                </div>
+            </div>   
+        </div>
+    </div>
+</section>
+   <!-- Testimonial Section -->
+   <section class="testimonial-section">
+    <div class="container">
+        <h2>What Our Students Say</h2>
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-touch="true" data-bs-interval="5000">
+            <div class="carousel-inner">
+                <!-- First Testimonial -->
+                <!--<div class="carousel-item active">-->
+                <!--    <div class="row justify-content-center">-->
+                <!--        <div class="col-md-8">-->
+                <!--            <div class="testimonial-card">-->
+                <!--                <img src="img/Amir_.png" alt="Student Photo">-->
+                <!--                <h5>AMIR BICHARA BECHIR <img src="img/chad_chad.png" style="width: 32px;height: 32px;"></h5>-->
+                <!--                <p>"Chers compatriotes, félicitations à notre Université Catholique du Rwanda pour son excellence académique. Rejoignez-nous pour une expérience éducative exceptionnelle sur notre campus accueillant. Étudier ici offre une opportunité unique d'élargir vos horizons et de développer des compétences interculturelles précieuses."</p>-->
+                <!--            </div>-->
+                <!--        </div>-->
+                <!--    </div>-->
+                <!--</div>-->
+
+                <!-- Second Testimonial -->
+                <div class="carousel-item active">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <div class="testimonial-card">
+                                <img src="img/ines_cur.png" alt="Student Photo">
+                                <h5>INES UKUNZE RUBIMBURA <img src="img/rwanda.png" style="width: 32px;height: 32px;"></h5>
+                                <p>"Studying in CUR is a great privilege due to their cutting edge technology which facilitate all learners to be exposed to real world tech experience and build a strong bridge replacing a gap in every corner of tech, not only this they also provide holistic education for each and every student"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Third Testimonial -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <div class="testimonial-card">
+                                <img src="img/Lyse_.png" alt="Student Photo">
+                                <h5>NIYUBUNTU Lyse Dorlyne <img src="img/burundi.png" style="width: 32px;height: 32px;"></h5>
+                                <p>"Étant une étudiante en commerce : je tiens à dire que étudier à l'Université Catholique du Rwanda est une très grande privilège car il est international il accueillis tous sans aucune exception et nous sommes vraiment confortables en plus de ça il a une très bonne éducation.Merci CUR"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            
+             <!-- Carousel Controls -->
+               <button class="custom-carousel-control prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                &#8249;
+            </button>
+            <button class="custom-carousel-control next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                &#8250;
+            </button>
+        </div>
+    </div>
+</section>
+<script async src='https://d2mpatx37cqexb.cloudfront.net/delightchat-whatsapp-widget/embeds/embed.min.js'></script>
+        <script>
+          var wa_btnSetting = {"btnColor":"#002c65","ctaText":"Talk to Us","cornerRadius":40,"marginBottom":20,"marginLeft":20,"marginRight":20,"btnPosition":"right","whatsAppNumber":"250733214677","welcomeMessage":"","zIndex":999999,"btnColorScheme":"light"};
+          window.onload = () => {
+            _waEmbed(wa_btnSetting);
+          };
+        </script>
+      
+      <script>
+document.addEventListener('DOMContentLoaded', function() {
+    const staffCarousel = document.getElementById('staffCarousel');
+    if (staffCarousel) {
+        const carousel = new bootstrap.Carousel(staffCarousel, {
+            interval: 4000,
+            wrap: true,
+            pause: 'hover'
+        });
+        
+        // Ensure smooth infinite looping
+        staffCarousel.addEventListener('slid.bs.carousel', function () {
+            // This ensures the carousel continues smoothly
+        });
+    }
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize news card animations
+    const newsCards = document.querySelectorAll('.news-card.loading');
+    
+    // Intersection Observer for scroll-triggered animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animationPlayState = 'running';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+    
+    newsCards.forEach(card => {
+        card.style.animationPlayState = 'paused';
+        observer.observe(card);
+    });
+    
+    // Enhanced hover effects
+    newsCards.forEach(card => {
+        card.addEventListener('mouseenter', function() {
+            this.style.zIndex = '10';
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.style.zIndex = '1';
+        });
+    });
+});
+</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footer Example</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .footer {
+            background-color: #002c65;
+            color: white;
+            padding: 40px 0 20px 0;
+        }
+        
+        .footer h5 {
+            color: #d8e100;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .footer a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 3px 0;
+            transition: color 0.3s ease;
+        }
+        
+        .footer a:hover {
+            color: #d8e100;
+        }
+        
+        .contact-info p {
+            margin-bottom: 8px;
+            line-height: 1.4;
+            color: white;
+        }
+        
+        .call-to-action {
+            background-color: #002c65;
+            padding: 50px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .call-to-action h2 {
+            margin-bottom: 30px;
+            color: #d8e100;
+        }
+        
+        .btn-light {
+            background-color: #d8e100;
+            border-color: #d8e100;
+            color: #002c65;
+            font-weight: 600;
+            padding: 12px 30px;
+        }
+        
+        .btn-light:hover {
+            background-color: #c5d000;
+            border-color: #c5d000;
+            color: #002c65;
+        }
+        
+        .footer hr {
+            border-color: white;
+            margin: 30px 0 20px 0;
+        }
+        
+        .footer .text-center p {
+            color: #95a5a6;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Call to Action Section -->
+    <section class="call-to-action" style="border-top: 2px solid #d8e100;">
+        <div class="container">
+            <h2>Join Us Today!</h2>
+            <a href="application_guide" class="btn btn-light me-3">Apply Now</a>
+            <a href="#" class="btn btn-light">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer" style="border-top: 2px solid #d8e100;">
+        <div class="container">
+            <div class="row">
+                <!-- Get in Touch -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Get in Touch</h5>
+                    <div class="contact-info">
+                        <p><strong>Registrar Office</strong></p>
+                        <p>+250733214677</p>
+                        <p>registrar@cur.ac.rw</p>
+                        <p><strong>General Enquiries</strong></p>
+                        <p>catholic.university.rwanda@cur.ac.rw</p>
+                    </div>
+                </div>
+
+                <!-- About Us -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>About Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.cur.ac.rw/curStory">Our Story</a></li>
+                        <li><a href="#">Donate</a></li>
+                        <li><a href="https://www.cur.ac.rw/curCampuses">Campuses</a></li>
+                        <li><a href="#">Job Vacancies</a></li>
+                    </ul>
+                </div>
+
+                <!-- Admissions -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Admissions</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.cur.ac.rw/application_guide">How to Apply</a></li>
+                        <li><a href="#">Fees and Payments</a></li>
+                        <li><a href="https://www.cur.ac.rw/admissionRequirements">Admission Requirements</a></li>
+                    </ul>
+                </div>
+
+                <!-- Faculties -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Faculties</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.cur.ac.rw/fed">Faculty of Education</a></li>
+                        <li><a href="https://www.cur.ac.rw/fst">Faculty of Science and Technology</a></li>
+                        <li><a href="https://www.cur.ac.rw/fcrs">The Faculty of Catechesis and Religious Sciences </a></li>
+                        <li><a href="https://www.cur.ac.rw/fcom">Facult of Business Studies</a></li>
+                        <li><a href="https://www.cur.ac.rw/phhn">Faculty of Health Sciences</a></li>
+                        <li><a href="https://www.cur.ac.rw/fsw">Faculty of Social work</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Line -->
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2024 Catholic University of Rwanda. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
